@@ -1,0 +1,98 @@
+.quotes {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 80% 40%, rgba(122, 31, 31, 0.14), transparent 28%),
+    #0f0f0f;
+}
+
+.quotes__track {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 7rem;
+  padding: 0 10vw;
+  width: max-content;
+}
+
+.quote-card {
+  min-width: 34rem;
+  max-width: 40rem;
+  padding: 2rem 2.2rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.02);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.22);
+  backdrop-filter: blur(4px);
+}
+
+.quote-card--intro {
+  min-width: 28rem;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  padding-left: 0;
+}
+
+.quote-card--accent {
+  transform: rotate(-2deg);
+}
+
+.quote-card:nth-child(4) {
+  transform: rotate(1.5deg);
+}
+
+.quote-card__eyebrow {
+  margin: 0 0 1rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.quote-card__title {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 3.6rem);
+  line-height: 0.98;
+  letter-spacing: -0.04em;
+  color: #f2f2f2;
+  max-width: 10ch;
+}
+
+.quote-card__text {
+  margin: 0;
+  font-size: clamp(1.2rem, 1.2vw, 1.2rem);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  color: #ece8e1;
+  max-width: 45ch;
+}
+
+.quote-card--accent .quote-card__text {
+  color: #d8c8bc;
+}
+
+@media (max-width: 900px) {
+  .quotes {
+    height: auto;
+    padding: 7rem 0 5rem;
+  }
+
+  .quotes__track {
+    width: auto;
+    display: grid;
+    gap: 1.5rem;
+    padding: 0 1.25rem;
+  }
+
+  .quote-card,
+  .quote-card--intro {
+    min-width: 0;
+    max-width: none;
+    transform: none !important;
+  }
+
+  .quote-card__text {
+    max-width: none;
+  }
+}

@@ -178,6 +178,7 @@ export default function Hero() {
 
   function toggleBook() {
     if (!openTlRef.current) return
+    if (openTlRef.current.isActive()) return
 
     if (!isOpen) {
       floatTweenRef.current?.pause()
@@ -194,6 +195,31 @@ export default function Hero() {
     }
   }
 
+  useEffect(() => {
+  function handleClickOutside(e: MouseEvent) {
+    if (!bookRef.current || !isOpen || !openTlRef.current) return
+
+    const target = e.target as Node
+
+    if (!bookRef.current.contains(target)) {
+      if (openTlRef.current.isActive()) return
+
+      openTlRef.current.reverse()
+      openTlRef.current.eventCallback('onReverseComplete', () => {
+        floatTweenRef.current?.resume()
+        glowTweenRef.current?.resume()
+      })
+      setIsOpen(false)
+    }
+  }
+
+  document.addEventListener('mousedown', handleClickOutside)
+
+  return () => {
+    document.removeEventListener('mousedown', handleClickOutside)
+  }
+}, [isOpen])
+
   return (
     <section ref={sectionRef} className="hero">
       <div className="hero__noise" />
@@ -205,7 +231,8 @@ export default function Hero() {
           </p>
 
           <h1 ref={titleRef} className="hero__title">
-            Alexandru Grama
+            Alexandru{" "}
+            <span className="hero__title-texture">Grama</span>
           </h1>
 
           <p ref={bookTitleRef} className="hero__book-title">
@@ -217,11 +244,11 @@ export default function Hero() {
           </p>
 
           <div ref={ctaRef} className="hero__actions">
-            <a href="#books" className="hero__button hero__button--primary">
-              Vezi cartea
+            <a href="#order" className="hero__button hero__button--primary">
+              Comandă cartea
             </a>
             <a href="#quote" className="hero__button hero__button--ghost">
-              Citește un fragment
+              Despre autor
             </a>
           </div>
         </div>
@@ -234,16 +261,6 @@ export default function Hero() {
               className={`book ${isOpen ? 'is-open' : ''}`}
               ref={bookRef}
               onClick={toggleBook}
-              onMouseEnter={() => {
-                if (!isOpen) {
-                  gsap.to(bookRef.current, { rotate: -4, duration: 0.3 })
-                }
-              }}
-              onMouseLeave={() => {
-                if (!isOpen) {
-                  gsap.to(bookRef.current, { rotate: -6, duration: 0.3 })
-                }
-              }}
               aria-expanded={isOpen}
               aria-label={isOpen ? 'Închide fragmentul' : 'Deschide fragmentul'}
             >
