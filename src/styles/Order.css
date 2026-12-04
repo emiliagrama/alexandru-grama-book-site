@@ -1,6 +1,9 @@
 .order {
   padding: 120px 0;
-  background: #0f0f0f;
+     background:
+    radial-gradient(circle at 75% 40%, rgba(122, 31, 31, 0.08), transparent 28%),
+    radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.6), transparent 40%),
+    #f2ebdf;
    scroll-margin-top: 50px;
 }
 
@@ -17,11 +20,12 @@
   font-size: 2.2rem;
   letter-spacing: -0.03em;
     margin-bottom: 30px;
+    color: #221d1d;
 }
 
 .order__text {
   margin-top: 12px;
-  color: #8a8a8a;
+  color: #666464;
   max-width: 520px;
   line-height: 1.6;
 }
@@ -36,11 +40,12 @@
   display: flex;
   flex-direction: column;
   gap: 8px;
+  color: #c72f2f !important;
 }
 
 .order__field label {
   font-size: 0.75rem;
-  color: #9b9a9a;
+  color: #413c3c;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -49,8 +54,9 @@
 .order__field textarea {
   background: transparent;
   border: 1px solid rgba(255,255,255,0.12);
+  border-color: rgba(112, 44, 44, 0.267);
   padding: 14px 14px;
-  color: #fff;
+  color: #110f0f;
   font-size: 0.95rem;
   outline: none;
   transition: border 0.25s ease;
@@ -58,16 +64,16 @@
 
 .order__field input:focus,
 .order__field textarea:focus {
-  border-color: rgba(255,255,255,0.5);
-  background: rgba(255,255,255,0.03);
+  border-color: rgba(97, 83, 83, 0.89);
+  background: rgba(255, 255, 255, 0.397);
 }
 
 .order__submit {
   margin-top: 16px;
   padding: 16px;
-  border: 1px solid rgba(255,255,255,0.25);
+  border: 1px solid rgba(255, 255, 255, 0.911);
   background: rgba(255,255,255,0.08);
-  color: #fff;
+  color: #413d3d;
   font-weight: 500;
   letter-spacing: 0.03em;
   cursor: pointer;
