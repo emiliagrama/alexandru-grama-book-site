@@ -54,6 +54,7 @@
   font-weight: 600;
   color: rgba(0, 0, 0, 0.767); 
 }
+
 .hero__title-texture {
   display: inline-block;
   position: relative;
@@ -73,6 +74,7 @@
   /* subtle readability boost */
   text-shadow: 0 0 1px rgba(31, 29, 29, 0.342);
 }
+
 .hero__title-texture::after {
   content: "";
   position: absolute;
