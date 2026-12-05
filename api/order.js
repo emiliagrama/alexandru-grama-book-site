@@ -61,14 +61,14 @@ export default async function handler(req, res) {
         </div>
       `,
       text: `
-Comandă nouă
+        Comandă nouă
 
-Nume: ${cleanName}
-Email: ${cleanEmail}
-Telefon: ${cleanPhone}
-Adresă livrare: ${cleanAddress}
+        Nume: ${cleanName}
+        Email: ${cleanEmail}
+        Telefon: ${cleanPhone}
+        Adresă livrare: ${cleanAddress}
 
-Plată: Ramburs
+        Plată: Ramburs
       `,
     });
 
