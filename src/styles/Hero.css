@@ -92,42 +92,19 @@
 }
 
 .hero__book-title {
-  font-size: clamp(1.2rem, 1.6vw, 1.6rem);
+  font-size: clamp(1.5rem, 1.9vw, 1.9rem);
   letter-spacing: 0.14em;
   text-transform: uppercase;
-
-   color: rgba(22, 2, 2, 0.39);
-
+  color: rgba(22, 2, 2, 0.541);
   margin-top: 2.5rem;
-  
-
-  transform: rotate(-2.55deg); /* subtle, not gimmicky */
 }
-.hero__book-title::before {
-  content: "";
-  position: absolute;
-  left: -14px;
-  top: 70%;
-  transform: translateY(-70%) rotate(-2.55deg);
 
-  width: 2px;
-  height: 18px;
-
-  background: linear-gradient(
-    to bottom,
-    #e53935,
-    #6d0b0b,
-    rgb(77, 6, 6)
-  );
-
-  opacity: 0.85;
-}
 
 .hero__subtitle {
   margin-top: 18px;
   max-width: 34rem;
   color: #6d6868bd;
-  font-size: clamp(0.8rem, 1.2vw, 1.2rem);
+  font-size: clamp(0.9rem, 1.2vw, 1.2rem);
   line-height: 1.35;
 }
 

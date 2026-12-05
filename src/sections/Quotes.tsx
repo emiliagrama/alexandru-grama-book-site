@@ -55,7 +55,7 @@ useEffect(() => {
     <section ref={sectionRef} className="quotes" aria-label="Fragmente din carte">
       <div ref={trackRef} className="quotes__track">
         <article className="quote-card quote-card--intro">
-          <p className="quote-card__eyebrow">Fragmente</p>
+          <p className="hero__eyebrow">Fragmente</p>
           <h2 className="quote-card__title">Câteva linii care nu vin cuminți.</h2>
         </article>
 
