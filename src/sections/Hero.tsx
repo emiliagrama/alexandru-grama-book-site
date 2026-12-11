@@ -221,7 +221,7 @@ export default function Hero() {
 }, [isOpen])
 
   return (
-    <section ref={sectionRef} className="hero">
+    <section id="acasa" ref={sectionRef} className="hero">
       <div className="hero__noise" />
 
       <div className="hero__container">
@@ -244,11 +244,19 @@ export default function Hero() {
           </p>
 
           <div ref={ctaRef} className="hero__actions">
-            <a href="#order" className="hero__button hero__button--primary">
+            <a
+              href="#comanda"
+              className="hero__button hero__button--primary"
+            >
               Comandă cartea
             </a>
-            <a href="#quote" className="hero__button hero__button--ghost">
-              Despre autor
+
+            <a
+              href="#cartea"
+              className="hero__button hero__button--ghost"
+            >
+              Descoperă cartea
+              <span aria-hidden="true">↗</span>
             </a>
           </div>
         </div>

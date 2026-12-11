@@ -1,13 +1,22 @@
 .hero {
   position: relative;
-  min-height: 100vh;
+  min-height: calc(100svh - var(--navbar-height));
   display: flex;
   align-items: center;
   overflow: hidden;
+
   background:
-    radial-gradient(circle at 75% 40%, rgba(122, 31, 31, 0.08), transparent 28%),
-    radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.6), transparent 40%),
-    #f2ebdf;
+    radial-gradient(
+      circle at 75% 40%,
+      rgba(89, 40, 46, 0.06),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at 20% 20%,
+      rgba(255, 255, 255, 0.5),
+      transparent 45%
+    ),
+    var(--color-paper);
 }
 
 .hero__noise {
@@ -25,13 +34,15 @@
 .hero__container {
   position: relative;
   z-index: 1;
-  width: min(1200px, calc(100% - 48px));
-  margin: 0 auto;
+  width: 100%;
+  max-width: var(--container-width);
+  margin-inline: auto;
+  padding: 48px var(--container-padding);
+
   display: grid;
   grid-template-columns: 1.05fr 0.95fr;
   align-items: center;
   gap: 48px;
-  padding: 72px 0;
 }
 
 .hero__content {
@@ -39,20 +50,22 @@
 }
 
 .hero__eyebrow {
-  margin-bottom: 28px;
-  color: var(--muted);
-  font-size: 0.88rem;
-  letter-spacing: 0.18em;
+  margin-bottom: 24px;
+  color: var(--color-accent);
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.15em;
   text-transform: uppercase;
 }
 
 .hero__title {
+  font-family: var(--font-primary);
   font-size: clamp(3.3rem, 7vw, 6.6rem);
   line-height: 0.96;
-  letter-spacing: -0.045em;
+  letter-spacing: -0.055em;
   max-width: 8.5ch;
   font-weight: 600;
-  color: rgba(0, 0, 0, 0.767); 
+  color: var(--color-ink);
 }
 
 .hero__title-texture {
@@ -93,58 +106,72 @@
 }
 
 .hero__book-title {
-  font-size: clamp(1.5rem, 1.9vw, 1.9rem);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: rgba(22, 2, 2, 0.541);
-  margin-top: 2.5rem;
+  font-family: var(--font-literary);
+  font-size: clamp(1.8rem, 3.2vw, 3rem);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  color: var(--color-ink);
+  margin-top: 2.8rem;
 }
 
-
 .hero__subtitle {
-  margin-top: 18px;
+  margin-top: 16px;
   max-width: 34rem;
-  color: #6d6868bd;
-  font-size: clamp(0.9rem, 1.2vw, 1.2rem);
-  line-height: 1.35;
+  color: var(--color-muted);
+  font-family: var(--font-literary);
+  font-style: italic;
+  font-size: clamp(1.2rem, 1.6vw, 1.5rem);
+  line-height: 1.5;
 }
 
 .hero__actions {
-  margin-top: 80px;
+  margin-top: 36px;
   display: flex;
   flex-wrap: wrap;
-  gap: 14px;
+  align-items: center;
+  gap: 24px;
 }
 
 .hero__button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 172px;
-  padding: 14px 22px;
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  color: var(--text);
-  text-decoration: none;
-  font-size: 0.95rem;
+  gap: 10px;
+  min-height: 48px;
+  padding: 14px 24px;
+  font-size: 0.85rem;
+  font-weight: 500;
   letter-spacing: 0.02em;
-  transition:
-    transform 220ms ease,
-    border-color 220ms ease,
-    background-color 220ms ease,
-    opacity 220ms ease;
-}
 
-.hero__button:hover {
-  transform: translateY(-2px);
+  transition:
+    background var(--transition),
+    color var(--transition),
+    transform var(--transition);
 }
 
 .hero__button--primary {
-  background: rgba(255, 255, 255, 0.06);
-  border-color: rgba(255, 255, 255, 0.2);
+  background: var(--color-accent);
+  color: var(--color-ivory);
+}
+
+.hero__button--primary:hover {
+  background: var(--color-accent-hover);
+  transform: translateY(-2px);
 }
 
 .hero__button--ghost {
   background: transparent;
+  color: var(--color-accent);
+  padding-inline: 0;
+}
+
+.hero__button--ghost span {
+  transition: transform var(--transition);
+}
+
+.hero__button--ghost:hover span {
+  transform: translate(3px, -3px);
 }
 
 .hero__visual {
@@ -174,7 +201,7 @@
 
 .book {
   position: relative;
-  width: min(360px, 72vw);
+  width: min(420px, 72vw);
   aspect-ratio: 0.68;
   transform-style: preserve-3d;
   background: transparent;
@@ -184,7 +211,7 @@
 }
 
 .book:focus-visible {
-  outline: 2px solid rgba(255, 255, 255, 0.5);
+  outline: 2px solid var(--color-accent);
   outline-offset: 10px;
 }
 
@@ -278,9 +305,13 @@
   position: relative;
   z-index: 1;
   height: 100%;
-  padding: 22px 20px;
+  padding: 32px;
   text-align: left;
-  color: #1a1614;
+  color: var(--color-ink);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .book__page-label {
@@ -288,14 +319,18 @@
   font-size: 0.7rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: #7a4a43;
+  color: var(--color-accent);
 }
 
 .book__page-text {
   margin: 0;
-  font-size: clamp(0.92rem, 1.4vw, 1.02rem);
-  line-height: 1.55;
-  color: #201918;
+  font-family: var(--font-literary);
+  font-size: clamp(1.2rem, 1.6vw, 1.5rem);
+  font-weight: 500;
+  font-style: italic;
+  line-height: 1.5;
+  color: var(--color-ink);
+  letter-spacing: 0.02em;
 }
 
 .book__cover {
@@ -306,8 +341,7 @@
   z-index: 4;
   backface-visibility: hidden;
   transform-style: preserve-3d;
-  box-shadow:
-    0 26px 70px rgba(0, 0, 0, 0.55);
+  box-shadow: 0 26px 60px rgba(0, 0, 0, 0.28);
     transform: translateZ(4px);
 }
 
@@ -326,7 +360,7 @@
   height: 34px;
   transform: translateX(-50%);
   border-radius: 50%;
-  background: rgba(0, 0, 0, 0.42);
+  background: rgba(37, 36, 33, 0.22);
   filter: blur(16px);
   pointer-events: none;
 }
