@@ -97,6 +97,20 @@ img {
   outline-offset: 4px;
 }
 
+.section-eyebrow {
+  margin-bottom: 24px;
+  font-family: var(--font-primary);
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+.section-eyebrow--light {
+  color: var(--color-sand);
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
