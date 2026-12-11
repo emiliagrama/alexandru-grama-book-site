@@ -1,73 +1,115 @@
-# React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Alexandru Grama — Author Website
 
-Currently, two official plugins are available:
+An interactive literary website designed and developed for Romanian author Alexandru Grama and his book *Curva de pe Biruinței*.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The project combines editorial design, interactive storytelling and modern frontend architecture to create a digital experience that reflects the author's literary identity.
 
-## React Compiler
+## Project Status
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Currently in active development.
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- React
+- TypeScript
+- Vite
+- GSAP & ScrollTrigger
+- CSS3
+- Vercel Serverless Functions
+- Git & GitHub
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Features
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- Interactive 3D book with animated opening
+- Scroll-driven horizontal literary fragments
+- Responsive navigation
+- Book presentation and synopsis
+- Expandable literary journal
+- Type-safe article data
+- Book ordering form
+- Back-to-top navigation
+- Reduced-motion support for the fragments section
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Design Approach
+
+The visual identity is inspired by literary publications and traditional print design.
+
+The interface combines warm paper tones, deep burgundy accents, expressive serif typography and minimalist editorial layouts.
+
+Typography:
+- Cormorant Garamond — literary and editorial content
+- Inter — navigation and interface elements
+
+## Project Architecture
+
+```text
+src/
+├── components/
+├── sections/
+├── data/
+├── styles/
+├── App.tsx
+└── main.tsx
+
+api/
+└── order.js
+
+public/
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+The application follows a component-based architecture with a separation between content, presentation and interaction logic.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Reusable design tokens provide visual consistency across sections, while TypeScript interfaces define structured journal content.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Animation Strategy
+
+GSAP is used to create interactive and scroll-driven experiences.
+
+The literary fragments section uses ScrollTrigger with responsive animation conditions and a vertical layout fallback for smaller screens and reduced-motion preferences.
+
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/emiliagrama/alexandru-grama-book-site.git
+cd alexandru-grama-book-site
 ```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Create a production build:
+
+```bash
+npm run build
+```
+
+## Deployment
+
+The project uses Vercel for hosting and serverless functionality.
+
+Server-side credentials must be configured through environment variables and must not be committed to the repository.
+
+## Developer
+
+**Emilia Grama — Web Developer**
+
+- Portfolio: https://emiliagrama.com
+- GitHub: https://github.com/emiliagrama
+
+## Copyright
+
+Literary texts, book excerpts and book artwork remain the property of their respective rights holders.
+
+Public access to this repository does not grant permission to reproduce or redistribute copyrighted literary content.
