@@ -1,7 +1,8 @@
 import  Navbar from './components/Navbar'
 import BackToTop from './components/BackToTop'
 import Hero from './sections/Hero'
-import Quotes from './sections/Quotes'
+import AboutBook from './sections/AboutBook'
+import Journal from './sections/Journal'
 import Order from './sections/Order'
 export default function App() {
   return (
@@ -9,7 +10,8 @@ export default function App() {
   <Navbar />
     <main>
       <Hero />
-      <Quotes />
+      <AboutBook />
+      <Journal />
       <Order />
     </main>
     <BackToTop />
