@@ -3,7 +3,7 @@ import '../styles/Navbar.css'
 
 const navLinks = [
   { label: 'Cartea', href: '#cartea' },
-  { label: 'Autorul', href: '#autor' },
+  { label: 'Autorul', href: '#autorul' },
   { label: 'Jurnal', href: '#jurnal' },
 ]
 
@@ -51,7 +51,7 @@ export default function Navbar() {
           ))}
 
           <a
-            href="#comanda"
+            href="#order"
             className="navbar-cta"
             onClick={() => setIsOpen(false)}
           >

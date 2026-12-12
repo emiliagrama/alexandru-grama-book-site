@@ -23,18 +23,7 @@ export default function AboutBook() {
           </div>
 
           <div className="about-book__content">
-            <button
-              type="button"
-              className="about-book__toggle"
-              aria-expanded={isExpanded}
-              aria-controls="literary-analysis"
-              onClick={() => setIsExpanded(prev => !prev)}
-            >
-              {isExpanded ? 'Citește mai puțin' : 'Citește mai mult'}
-              <span aria-hidden="true">
-                {isExpanded ? '↑' : '↓'}
-              </span>
-            </button>
+
            <div className="about-book__analysis">
               <h3> Punctele forte ale cărții</h3>
 
@@ -44,7 +33,18 @@ export default function AboutBook() {
                 identitate literară puternică, plasându-l în zona prozei
                 confesive de factură naturalistă și existențialistă.
               </p>
-
+              <button
+                type="button"
+                className="about-book__toggle"
+                aria-expanded={isExpanded}
+                aria-controls="literary-analysis"
+                onClick={() => setIsExpanded(prev => !prev)}
+              >
+                {isExpanded ? 'Citește mai puțin' : 'Citește mai mult'}
+                <span aria-hidden="true">
+                  {isExpanded ? '↑' : '↓'}
+                </span>
+              </button>
               <div
                 id="literary-analysis"
                 className="about-book__analysis-grid"
@@ -122,7 +122,7 @@ export default function AboutBook() {
               </div>
             </div>
 
-            <a href="#comanda" className="about-book__cta">
+            <a href="#order" className="about-book__cta">
               Comandă cartea
               <span aria-hidden="true">↗</span>
             </a>

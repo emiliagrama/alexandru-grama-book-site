@@ -245,7 +245,7 @@ export default function Hero() {
 
           <div ref={ctaRef} className="hero__actions">
             <a
-              href="#comanda"
+              href="#order"
               className="hero__button hero__button--primary"
             >
               Comandă cartea

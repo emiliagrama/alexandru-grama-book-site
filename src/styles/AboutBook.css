@@ -161,14 +161,17 @@
 
   .about-book__heading,
   .about-book__analysis > h3,
-  .about-book__analysis > p {
+  .about-book__analysis > p,
+  .about-book__toggle,
+  .about-book__analysis-grid,
+  .about-book__cta {
     grid-column: 1;
     grid-row: auto;
   }
 
   .about-book__analysis-item h4 {
-  min-height: 0;
-}
+    min-height: 0;
+  }
 
   .about-book__analysis > p {
     margin-top: -16px;
