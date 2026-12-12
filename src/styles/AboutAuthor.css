@@ -1,0 +1,61 @@
+.about-author {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  padding-block: var(--section-padding);
+}
+
+.about-author__container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: clamp(40px, 8vw, 120px);
+}
+
+.about-author__portrait {
+  aspect-ratio: 4 / 5;
+  background: rgba(0, 0, 0, 0.04);
+}
+
+.about-author__portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.about-author__title {
+  font-family: var(--font-literary);
+  font-size: clamp(3rem, 5vw, 5.5rem);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+}
+
+.about-author__title em {
+  display: block;
+  font-weight: 400;
+}
+
+.about-author__bio {
+  margin-top: 32px;
+  font-family: var(--font-literary);
+  font-size: clamp(1.2rem, 1.5vw, 1.5rem);
+  line-height: 1.7;
+}
+
+.about-author__bio p + p {
+  margin-top: 24px;
+}
+
+@media (max-width: 900px) {
+  .about-author__container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .about-author__portrait {
+    width: 100%;
+    max-width: 480px;
+    margin-inline: auto;
+  }
+}

@@ -3,8 +3,8 @@ import '../styles/Navbar.css'
 
 const navLinks = [
   { label: 'Cartea', href: '#cartea' },
-  { label: 'Jurnal', href: '#jurnal' },
   { label: 'Autorul', href: '#autor' },
+  { label: 'Jurnal', href: '#jurnal' },
 ]
 
 export default function Navbar() {
