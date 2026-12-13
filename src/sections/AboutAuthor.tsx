@@ -6,7 +6,11 @@ export default function AboutAuthor() {
       <div className="container about-author__container">
 
         <div className="about-author__portrait">
-          {/* Author portrait */}
+        <img
+            src="/images/alex.png"
+            alt="Portret ilustrat al scriitorului Alexandru Grama"
+            loading="lazy"
+        />
         </div>
 
         <div className="about-author__content">
