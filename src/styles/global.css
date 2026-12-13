@@ -111,6 +111,15 @@ img {
   color: var(--color-sand);
 }
 
+
+.book-symbol {
+  display: inline-block;
+  height: 0.8em;
+  width: auto;
+  vertical-align: -0.02em;
+  margin-inline: 1px;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

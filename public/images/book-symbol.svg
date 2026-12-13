@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 110">
+  <path
+    fill="#831f2b"
+    d="M5 10
+       C-5 0 43 -5 43 7
+       C43 15 28 20 29 35
+       C30 48 45 52 45 69
+       C45 85 31 109 26 109
+       C19 109 5 84 5 67
+       C5 51 18 44 17 31
+       C16 20 10 16 5 10Z"
+  />
+  <ellipse
+    cx="17" cy="8" rx="7" ry="3"
+    fill="#ffffff"
+    transform="rotate(-12 17 8)"
+  />
+  <path
+    fill="#ffffff"
+    d="M12 65
+       C8 61 12 82 22 96
+       C25 100 19 75 12 65Z"
+  />
+</svg>

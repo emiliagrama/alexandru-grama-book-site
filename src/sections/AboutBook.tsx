@@ -17,8 +17,11 @@ export default function AboutBook() {
             </p>
 
             <h2 className="about-book__title">
-              Curびa de pe
-              <em>Biruinței.</em>
+              Cur<img
+                src="/images/book-symbol.svg"
+                alt="v"
+                className="book-symbol"
+              />a de pe Biruinței
             </h2>
           </div>
 

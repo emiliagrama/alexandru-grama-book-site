@@ -236,7 +236,11 @@ export default function Hero() {
           </h1>
 
           <p ref={bookTitleRef} className="hero__book-title">
-            Curびa de pe Biruinței
+            Cur<img
+              src="/images/book-symbol.svg"
+              alt="v"
+              className="book-symbol"
+            />a de pe Biruinței
           </p>
 
           <p ref={subtitleRef} className="hero__subtitle">

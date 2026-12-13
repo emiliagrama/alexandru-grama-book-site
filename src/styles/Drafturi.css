@@ -57,7 +57,8 @@
   color: var(--color-muted);
 }
 
-.drafturi__preview h3 {
+.drafturi__article-title {
+  display: block;
   margin-block: 8px;
   font-family: var(--font-literary);
   font-size: clamp(1.8rem, 3vw, 2.8rem);
@@ -65,13 +66,19 @@
   transition: color var(--transition);
 }
 
-.drafturi__preview p {
+.drafturi__gem {
+  display: inline-block;
+  filter: hue-rotate(145deg) saturate(0.85) brightness(0.85);
+}
+
+.drafturi__excerpt {
+  display: block;
   font-family: var(--font-literary);
   font-size: 1.3rem;
   color: var(--color-muted);
 }
 
-.drafturi__trigger:hover h3 {
+.drafturi__trigger:hover .drafturi__article-title {
   color: var(--color-accent);
 }
 

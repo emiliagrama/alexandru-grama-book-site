@@ -44,7 +44,7 @@ export default function Drafturi() {
                     {String(index + 1).padStart(2, '0')}
                   </span>
 
-                  <div className="drafturi__preview">
+                  <span className="drafturi__preview">
                     <time dateTime={article.date}>
                       {new Date(article.date).toLocaleDateString(
                         'ro-RO',
@@ -57,14 +57,23 @@ export default function Drafturi() {
                       )}
                     </time>
 
-                    <h3>{article.title}</h3>
-                    <p>{article.excerpt}</p>
+                    <span className="drafturi__article-title">
+                      {article.title.split('💎').map((part, index) => (
+                        <span key={index}>
+                          {index > 0 && <span className="drafturi__gem">💎</span>}
+                          {part}
+                        </span>
+                      ))}
+                    </span>
+
+                    <span className="drafturi__excerpt">
+                      {article.excerpt}
+                    </span>
                                         
                     <span className="drafturi__read-more">
                     {isOpen ? 'Restrânge textul' : 'Citește mai mult'}
                     </span>
-                  </div>
-
+                  </span>
                 </button>
 
                 <div
