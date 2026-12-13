@@ -1,14 +1,14 @@
-.journal {
+.drafturi {
   padding-block: var(--section-padding);
   background: var(--color-paper);
   color: var(--color-ink);
 }
 
-.journal__heading {
+.drafturi__heading {
   margin-bottom: clamp(40px, 6vw, 80px);
 }
 
-.journal__title {
+.drafturi__title {
   font-family: var(--font-literary);
   font-size: clamp(3rem, 5vw, 5rem);
   font-weight: 500;
@@ -16,26 +16,26 @@
   letter-spacing: -0.025em;
 }
 
-.journal__title em {
+.drafturi__title em {
   display: block;
   font-weight: 400;
   color: var(--color-accent);
 }
 
-.journal__description {
+.drafturi__description {
   margin-top: 24px;
   color: var(--color-muted);
 }
 
-.journal__article {
+.drafturi__article {
   border-top: 1px solid #d2c8b9;
 }
 
-.journal__article:last-child {
+.drafturi__article:last-child {
   border-bottom: 1px solid #d2c8b9;
 }
 
-.journal__trigger {
+.drafturi__trigger {
   display: grid;
   grid-template-columns: 60px 1fr;
   align-items: center;
@@ -49,15 +49,15 @@
   cursor: pointer;
 }
 
-.journal__number,
-.journal__preview time {
+.drafturi__number,
+.drafturi__preview time {
   font-family: var(--font-primary);
   font-size: 0.75rem;
   letter-spacing: 0.1em;
   color: var(--color-muted);
 }
 
-.journal__preview h3 {
+.drafturi__preview h3 {
   margin-block: 8px;
   font-family: var(--font-literary);
   font-size: clamp(1.8rem, 3vw, 2.8rem);
@@ -65,17 +65,17 @@
   transition: color var(--transition);
 }
 
-.journal__preview p {
+.drafturi__preview p {
   font-family: var(--font-literary);
   font-size: 1.3rem;
   color: var(--color-muted);
 }
 
-.journal__trigger:hover h3 {
+.drafturi__trigger:hover h3 {
   color: var(--color-accent);
 }
 
-.journal__read-more {
+.drafturi__read-more {
   display: inline-block;
   margin-top: 12px;
   font-family: var(--font-primary);
@@ -84,11 +84,11 @@
   color: var(--color-accent);
 }
 
-.journal__trigger:hover .journal__read-more {
+.drafturi__trigger:hover .drafturi__read-more {
   text-decoration: underline;
 }
 
-.journal__content {
+.drafturi__content {
   max-width: 800px;
   padding: 0 40px 40px 84px;
   font-family: var(--font-literary);
@@ -99,13 +99,13 @@
 }
 
 @media (max-width: 600px) {
-  .journal__trigger {
+  .drafturi__trigger {
     grid-template-columns: 24px 1fr;
     gap: 12px;
     padding-block: 24px;
   }
 
-  .journal__content {
+  .drafturi__content {
     padding: 0 0 24px 36px;
   }
 }

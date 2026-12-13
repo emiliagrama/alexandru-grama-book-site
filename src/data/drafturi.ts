@@ -1,4 +1,4 @@
-export interface JournalArticle {
+export interface DrafturiArticle {
   id: number
   title: string
   date: string
@@ -6,7 +6,7 @@ export interface JournalArticle {
   content: string
 }
 
-export const articles: JournalArticle[] = [
+export const articles: DrafturiArticle[] = [
   {
     id: 1,
     title: 'Primul text',

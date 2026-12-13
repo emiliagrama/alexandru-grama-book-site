@@ -1,50 +1,50 @@
 import { useState } from 'react'
-import { articles } from '../data/journal'
-import '../styles/Journal.css'
+import { articles } from '../data/drafturi'
+import '../styles/Drafturi.css'
 
-export default function Journal() {
+export default function Drafturi() {
   const [activeId, setActiveId] = useState<number | null>(null)
 
   return (
-    <section id="jurnal" className="journal">
+    <section id="drafturi" className="drafturi">
       <div className="container">
 
-        <div className="journal__heading">
-          <p className="section-eyebrow">Jurnal</p>
+        <div className="drafturi__heading">
+          <p className="section-eyebrow">Drafturi</p>
 
-          <h2 className="journal__title">
+          <h2 className="drafturi__title">
             Dincolo de
             <em>paginile cărții.</em>
           </h2>
 
-          <p className="journal__description">
+          <p className="drafturi__description">
             Gânduri, observații și alte rânduri.
           </p>
         </div>
 
-        <div className="journal__articles">
+        <div className="drafturi__articles">
           {articles.map((article, index) => {
             const isOpen = activeId === article.id
 
             return (
               <article
                 key={article.id}
-                className="journal__article"
+                className="drafturi__article"
               >
                 <button
                   type="button"
-                  className="journal__trigger"
+                  className="drafturi__trigger"
                   aria-expanded={isOpen}
                   aria-controls={`article-${article.id}`}
                   onClick={() =>
                     setActiveId(isOpen ? null : article.id)
                   }
                 >
-                  <span className="journal__number">
+                  <span className="drafturi__number">
                     {String(index + 1).padStart(2, '0')}
                   </span>
 
-                  <div className="journal__preview">
+                  <div className="drafturi__preview">
                     <time dateTime={article.date}>
                       {new Date(article.date).toLocaleDateString(
                         'ro-RO',
@@ -60,7 +60,7 @@ export default function Journal() {
                     <h3>{article.title}</h3>
                     <p>{article.excerpt}</p>
                                         
-                    <span className="journal__read-more">
+                    <span className="drafturi__read-more">
                     {isOpen ? 'Restrânge textul' : 'Citește mai mult'}
                     </span>
                   </div>
@@ -69,7 +69,7 @@ export default function Journal() {
 
                 <div
                   id={`article-${article.id}`}
-                  className="journal__content"
+                  className="drafturi__content"
                   hidden={!isOpen}
                 >
                   <p>{article.content}</p>

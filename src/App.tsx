@@ -3,7 +3,7 @@ import BackToTop from './components/BackToTop'
 import Hero from './sections/Hero'
 import AboutBook from './sections/AboutBook'
 import AboutAuthor from './sections/AboutAuthor'
-import Journal from './sections/Journal'
+import Drafturi from './sections/Drafturi'
 import Order from './sections/Order'
 import Footer from './components/Footer'
 
@@ -15,7 +15,7 @@ export default function App() {
         <Hero />
         <AboutBook />
         <AboutAuthor />
-        <Journal />
+        <Drafturi />
         <Order />
       </main>
       <Footer />      
