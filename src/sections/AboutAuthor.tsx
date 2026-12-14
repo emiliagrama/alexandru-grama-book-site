@@ -27,10 +27,10 @@ export default function AboutAuthor() {
 
           <div className="about-author__bio">
            <p>
-  Proză confesivă, realism brutal și luciditate incomodă.
-  Descoperă cărțile, manuscrisele și universul literar
-  al scriitorului Alexandru Grama.
-</p>
+            Proză confesivă, realism brutal și luciditate incomodă.
+            Descoperă cărțile, manuscrisele și universul literar
+            al scriitorului Alexandru Grama.
+          </p>
           </div>
         </div>
 

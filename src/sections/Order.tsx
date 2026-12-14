@@ -51,7 +51,6 @@ export default function Order() {
           <h2 className="order__title">Comandă cartea</h2>
           <p className="order__text">
             Completează datele și vei fi contactat pentru confirmarea comenzii.
-            Plata se face la livrare (ramburs).
           </p>
         </div>
 
