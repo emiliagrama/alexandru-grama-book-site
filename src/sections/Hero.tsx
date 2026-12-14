@@ -240,6 +240,8 @@ export default function Hero() {
               src="/images/book-symbol.svg"
               alt="v"
               className="book-symbol"
+              width={48}
+              height={110}
             />a de pe Biruinței
           </p>
 
@@ -291,9 +293,12 @@ export default function Hero() {
 
               <div ref={coverRef} className="book__cover">
                 <img
-                  src="/images/curva-cover.png"
+                  src="/images/curva_cover.webp"
                   alt="Curva de pe Biruinței - Alexandru Grama"
                   className="book__cover-img"
+                  width={569}
+                  height={785}
+                  fetchPriority="high"
                 />
               </div>
             </div>

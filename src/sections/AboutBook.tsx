@@ -21,6 +21,8 @@ export default function AboutBook() {
                 src="/images/book-symbol.svg"
                 alt="v"
                 className="book-symbol"
+                width={48}
+                height={110}
               />a de pe Biruinței
             </h2>
           </div>

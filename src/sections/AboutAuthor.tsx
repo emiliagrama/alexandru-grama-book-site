@@ -10,6 +10,8 @@ export default function AboutAuthor() {
             src="/images/alex.png"
             alt="Portret ilustrat al scriitorului Alexandru Grama"
             loading="lazy"
+              width={697}
+              height={639}
         />
         </div>
 
