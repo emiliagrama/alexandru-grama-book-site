@@ -1,7 +1,5 @@
 import { Resend } from 'resend';
 
-const resend = new Resend(process.env.RESEND_API_KEY);
-
 function escapeHtml(str = '') {
   return str
     .replace(/&/g, '&amp;')
@@ -16,13 +14,31 @@ export default async function handler(req, res) {
     return res.status(405).json({ error: 'Method not allowed.' });
   }
 
-  const { name, email, phone, address } = req.body;
+  const { name, email, phone, address } = req.body || {};
+
+  if (![name, email, phone, address].every(
+    value => typeof value === 'string'
+  )) {
+    return res.status(400).json({
+      error: 'Datele introduse sunt invalide.'
+    });
+  }
+  if (
+    name.length > 100 ||
+    email.length > 254 ||
+    phone.length > 30 ||
+    address.length > 500
+  ) {
+    return res.status(400).json({
+      error: 'Datele introduse sunt prea lungi.'
+    });
+  }
 
   if (!name || name.trim().length < 2) {
     return res.status(400).json({ error: 'Numele este prea scurt.' });
   }
 
-  if (!email || !email.includes('@')) {
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) {
     return res.status(400).json({ error: 'Email invalid.' });
   }
 
@@ -45,10 +61,17 @@ export default async function handler(req, res) {
   const safeAddress = escapeHtml(cleanAddress).replace(/\n/g, '<br />');
 
   try {
+    if (!process.env.RESEND_API_KEY || !process.env.ORDER_EMAIL) {
+      return res.status(503).json({
+        error: 'Serviciul de comenzi este momentan indisponibil.'
+      });
+    }
+
+    const resend = new Resend(process.env.RESEND_API_KEY);
     const { error } = await resend.emails.send({
       from: "Comanda Carte <contact@emiliagrama.com>",
       to: process.env.ORDER_EMAIL,
-      reply_to: cleanEmail,
+      replyto: cleanEmail,
       subject: `Comandă nouă carte – ${cleanName}`,
       html: `
         <div style="font-family: Arial, sans-serif; line-height: 1.6; color: #111;">

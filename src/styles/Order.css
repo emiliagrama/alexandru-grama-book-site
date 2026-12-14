@@ -100,6 +100,26 @@
   color: var(--color-paper);
 }
 
+.order__submit:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.order__success,
+.order__error {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin-top: 12px;
+}
+
+.order__success {
+  color: #d4e5c4;
+}
+
+.order__error {
+  color: #ffb8b8;
+}
+
 @media (max-width: 900px) {
   .order__container {
     width: calc(100% - 40px);
