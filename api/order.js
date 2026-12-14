@@ -69,9 +69,9 @@ export default async function handler(req, res) {
 
     const resend = new Resend(process.env.RESEND_API_KEY);
     const { error } = await resend.emails.send({
-      from: "Comanda Carte <contact@emiliagrama.com>",
+      from: "Alexandru Grama <contact@alexandrugrama.com>",
       to: process.env.ORDER_EMAIL,
-      replyto: cleanEmail,
+      replyTo: cleanEmail,
       subject: `Comandă nouă carte – ${cleanName}`,
       html: `
         <div style="font-family: Arial, sans-serif; line-height: 1.6; color: #111;">
