@@ -26,7 +26,11 @@ export default function AboutAuthor() {
           </h2>
 
           <div className="about-author__bio">
-            {/* Author biography */}
+           <p>
+  Proză confesivă, realism brutal și luciditate incomodă.
+  Descoperă cărțile, manuscrisele și universul literar
+  al scriitorului Alexandru Grama.
+</p>
           </div>
         </div>
 
