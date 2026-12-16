@@ -154,7 +154,7 @@ export default function Hero() {
           revealPageRef.current,
           {
             autoAlpha: 1,
-            x: 92,
+            x: () => Math.min(92, window.innerWidth * 0.045),
             y: -16,
             rotate: -4,
             duration: 0.82,
