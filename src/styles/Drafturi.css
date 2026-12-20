@@ -66,11 +66,6 @@
   transition: color var(--transition);
 }
 
-.drafturi__gem {
-  display: inline-block;
-  filter: hue-rotate(145deg) saturate(0.85) brightness(0.85);
-}
-
 .drafturi__excerpt {
   display: block;
   font-family: var(--font-literary);
@@ -99,7 +94,7 @@
   max-width: 800px;
   padding: 0 40px 40px 84px;
   font-family: var(--font-literary);
-  font-size: clamp(1.3rem, 1.6vw, 1.6rem);
+  font-size: 1.3rem;
   line-height: 1.7;
   letter-spacing: 0.02em;
   white-space: pre-wrap;

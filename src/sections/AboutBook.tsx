@@ -56,7 +56,7 @@ export default function AboutBook() {
                 hidden={!isExpanded}
               >
                 <article className="about-book__analysis-item">
-                  <h4>A. Autenticitatea vocii narative și asumarea radicală</h4>
+                  <h4>Autenticitatea vocii narative și asumarea radicală</h4>
 
                   <p>
                     Cel mai mare atu al operei este vocea
@@ -75,7 +75,7 @@ export default function AboutBook() {
                 </article>
 
                 <article className="about-book__analysis-item">
-                  <h4>B. Filiația stilistică și culturală bine integrată</h4>
+                  <h4>Filiația stilistică și culturală bine integrată</h4>
 
                   <p>
                     Textul nu ascunde, ci își valorifică influențele
@@ -94,7 +94,7 @@ export default function AboutBook() {
                 </article>
 
                 <article className="about-book__analysis-item">
-                  <h4>C. Abilitatea de a surprinde dinamica absurdului cotidian</h4>
+                  <h4>Abilitatea de a surprinde dinamica absurdului cotidian</h4>
 
                   <p>
                     Cartea excelează în satira societății contemporane și a
@@ -109,7 +109,7 @@ export default function AboutBook() {
                 </article>
 
                 <article className="about-book__analysis-item">
-                  <h4>D. Tensiunea psihologică și jocurile de putere în relații</h4>
+                  <h4>Tensiunea psihologică și jocurile de putere în relații</h4>
 
                   <p>
                     Relațiile descrise nu sunt simple interacțiuni erotice,

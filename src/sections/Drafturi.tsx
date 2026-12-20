@@ -10,7 +10,7 @@ export default function Drafturi() {
       <div className="container">
 
         <div className="drafturi__heading">
-          <p className="section-eyebrow">Drafturi</p>
+          <p className="section-eyebrow">Ciorne</p>
 
           <h2 className="drafturi__title">
             Dincolo de
@@ -36,9 +36,20 @@ export default function Drafturi() {
                   className="drafturi__trigger"
                   aria-expanded={isOpen}
                   aria-controls={`article-${article.id}`}
-                  onClick={() =>
+                  onClick={(event) => {
+                    const trigger = event.currentTarget
+
                     setActiveId(isOpen ? null : article.id)
-                  }
+
+                    if (!isOpen && activeId !== null) {
+                      requestAnimationFrame(() => {
+                        trigger.scrollIntoView({
+                          behavior: 'instant',
+                          block: 'start'
+                        })
+                      })
+                    }
+                  }}
                 >
                   <span className="drafturi__number">
                     {String(index + 1).padStart(2, '0')}
@@ -58,12 +69,7 @@ export default function Drafturi() {
                     </time>
 
                     <span className="drafturi__article-title">
-                      {article.title.split('💎').map((part, index) => (
-                        <span key={index}>
-                          {index > 0 && <span className="drafturi__gem">💎</span>}
-                          {part}
-                        </span>
-                      ))}
+                      {article.title}
                     </span>
 
                     <span className="drafturi__excerpt">

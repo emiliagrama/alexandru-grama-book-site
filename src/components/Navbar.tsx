@@ -4,7 +4,7 @@ import '../styles/Navbar.css'
 const navLinks = [
   { label: 'Cartea', href: '#cartea' },
   { label: 'Autorul', href: '#autorul' },
-  { label: 'Drafturi', href: '#drafturi' },
+  { label: 'Ciorne', href: '#drafturi' },
 ]
 
 export default function Navbar() {
